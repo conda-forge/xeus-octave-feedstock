@@ -1,6 +1,6 @@
 context:
-  version: "0.7.0"
-  build_number: 3
+  version: "1.0.0"
+  build_number: 0
 
 package:
   name: xeus-octave
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/jupyter-xeus/xeus-octave/archive/v${{ version }}.tar.gz
-  sha256: e741fde4ee7abe94f74dd2a210041d40cdb89b4bd4c94b36650b47230034fc8d
+  sha256: 890c3e4ebd63ea3958070118b52150df18f1709bb40c84153ac30bf6ff63712e
 
 build:
   number: ${{ build_number }}
@@ -25,15 +25,15 @@ requirements:
       then:
         - make
   host:
-    - octave >=10.0,<11.0
+    - octave >=11.0,<12.0
     - if: linux
       then:
         - xorg-libxfixes
     - glfw
     - glad
     - libpng
-    - xeus >=6,<7
-    - xeus-zmq >=4.0,<5.0
+    - xeus >=7,<8
+    - xeus-zmq >=5.0,<6.0
     - nlohmann_json
     - nlohmann_json-abi
 
